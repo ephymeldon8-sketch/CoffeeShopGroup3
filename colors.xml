@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Main brand colors — Rich Coffee Theme -->
+    <color name="primary">#6F4E37</color>       <!-- Deep Coffee Brown -->
+    <color name="primary_light">#A67B5B</color> <!-- Light Coffee -->
+    <color name="accent">#D2B48C</color>        <!-- Tan / Cream -->
+    <color name="dark_brown">#3C2A21</color>    <!-- Very Dark Brown -->
+    <color name="cream">#F5F5DC</color>         <!-- Cream Background -->
+    <color name="white">#FFFFFF</color>
+    <color name="text_dark">#2C2C2C</color>
+    <color name="text_light">#FFFFFF</color>
+    <color name="divider">#BCAAA4</color>
+</resources>

@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="@color/cream">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Header -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="80dp"
+            android:text="☕ Coffee Shop"
+            android:textSize="32sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:background="@drawable/rounded_header"
+            android:textColor="@color/text_light"
+            android:layout_marginBottom="20dp"
+            android:elevation="4dp"/>
+
+        <!-- Coffee Type Input -->
+        <EditText
+            android:id="@+id/etCoffeeType"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:hint="Enter coffee type e.g. Latte, Espresso"
+            android:background="@drawable/rounded_input"
+            android:textColor="@color/text_dark"
+            android:textColorHint="#8D6E63"
+            android:paddingHorizontal="15dp"
+            android:layout_marginBottom="20dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Number of cups"
+            android:textSize="18sp"
+            android:textColor="@color/dark_brown"
+            android:layout_marginBottom="10dp"/>
+
+        <!-- Quantity Counter -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginBottom="30dp">
+
+            <Button
+                android:id="@+id/btnMinus"
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:text="−"
+                android:textSize="40sp"
+                android:background="@drawable/rounded_button"
+                android:textColor="@color/text_light"
+                android:elevation="3dp"/>
+
+            <TextView
+                android:id="@+id/tvQuantity"
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:text="1"
+                android:textSize="40sp"
+                android:gravity="center"
+                android:background="@drawable/rounded_white"
+                android:textColor="@color/primary"
+                android:layout_marginHorizontal="8dp"
+                android:elevation="2dp"/>
+
+            <Button
+                android:id="@+id/btnPlus"
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:text="+"
+                android:textSize="40sp"
+                android:background="@drawable/rounded_button"
+                android:textColor="@color/text_light"
+                android:elevation="3dp"/>
+        </LinearLayout>
+
+        <!-- Toppings Section -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="🍞 Toppings"
+            android:textSize="22sp"
+            android:background="@drawable/rounded_header"
+            android:textColor="@color/text_light"
+            android:paddingHorizontal="15dp"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="20dp"
+            android:elevation="2dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/rounded_white"
+            android:padding="15dp"
+            android:layout_marginBottom="40dp"
+            android:elevation="2dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:paddingVertical="8dp">
+
+                <CheckBox
+                    android:id="@+id/cbChapati"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Chapati"
+                    android:textSize="18sp"
+                    android:textColor="@color/text_dark"
+                    android:checked="true"
+                    android:buttonTint="@color/primary"/>
+
+                <CheckBox
+                    android:id="@+id/cbGitheri"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Githeri"
+                    android:textSize="18sp"
+                    android:textColor="@color/text_dark"
+                    android:layout_marginStart="40dp"
+                    android:buttonTint="@color/primary"/>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:paddingVertical="8dp">
+
+                <CheckBox
+                    android:id="@+id/cbMandazi"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Mandazi"
+                    android:textSize="18sp"
+                    android:textColor="@color/text_dark"
+                    android:buttonTint="@color/primary"/>
+
+                <CheckBox
+                    android:id="@+id/cbBread"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Bread"
+                    android:textSize="18sp"
+                    android:textColor="@color/text_dark"
+                    android:layout_marginStart="40dp"
+                    android:buttonTint="@color/primary"/>
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Action Buttons → NOW FULLY VISIBLE BECAUSE WE CAN SCROLL -->
+        <Button
+            android:id="@+id/btnPlaceOrder"
+            android:layout_width="match_parent"
+            android:layout_height="70dp"
+            android:text="✅ PLACE ORDER"
+            android:textSize="22sp"
+            android:background="@drawable/rounded_button"
+            android:textColor="@color/text_light"
+            android:layout_marginBottom="15dp"
+            android:elevation="4dp"/>
+
+        <Button
+            android:id="@+id/btnViewOrders"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="📋 VIEW ALL ORDERS"
+            android:textSize="18sp"
+            android:background="@drawable/rounded_button_light"
+            android:textColor="@color/text_light"
+            android:elevation="3dp"/>
+
+    </LinearLayout>
+</ScrollView>
